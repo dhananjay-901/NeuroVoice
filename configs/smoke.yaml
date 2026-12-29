@@ -1,0 +1,2 @@
+model: {hidden: 32, layers: 1}
+train: {epochs: 15, patience: 5}
