@@ -1,4 +1,4 @@
-# neurovoice
+# NeuroVoice
 
 Can the way someone speaks hint at a neurodegenerative disease early on? This is
 a research pipeline for exploring that question. It compares a bidirectional
